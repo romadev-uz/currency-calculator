@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.header .icon {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.header img {
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+.header .accent {
+  color: #176348;
+}
